@@ -1,0 +1,164 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Teclado Mecânico RGB",
+      "price": 299.90,
+      "category": "Periféricos",
+      "image": "/public/products/img-teclado.jpg",
+      "description": "Teclado switch blue com iluminação RGB customizável."
+    },
+    {
+      "id": "2",
+      "name": "Mouse Gamer 16000 DPI",
+      "price": 189.90,
+      "category": "Periféricos",
+      "image": "/public/products/img-mouse.webp",
+      "description": "Mouse gamer de alta precisão com sensor óptico avançado."
+    },
+    {
+      "id": "3",
+      "name": "Headset Gamer Surround",
+      "price": 349.90,
+      "category": "Áudio",
+      "image": "/public/products/img-headset.png",
+      "description": "Headset com som surround 7.1 e microfone com redução de ruído."
+    },
+    {
+      "id": "4",
+      "name": "Monitor Full HD 24\"",
+      "price": 899.90,
+      "category": "Monitores",
+      "image": "/public/products/img-monitor.webp",
+      "description": "Monitor 24 polegadas Full HD com taxa de atualização de 75Hz."
+    },
+    {
+      "id": "5",
+      "name": "Mousepad Gamer XXL",
+      "price": 99.90,
+      "category": "Periféricos",
+      "image": "/public/products/img-mousepad.jfif",
+      "description": "Mousepad extra grande com base antiderrapante."
+    },
+    {
+      "id": "6",
+      "name": "Cadeira Gamer Ergonômica",
+      "price": 1299.90,
+      "category": "Móveis",
+      "image": "/public/products/img-cadeira.webp",
+      "description": "Cadeira ergonômica com ajuste de altura e apoio lombar."
+    },
+    {
+      "id": "7",
+      "name": "Webcam Full HD",
+      "price": 249.90,
+      "category": "Acessórios",
+      "image": "/public/products/img-webcam.webp",
+      "description": "Webcam 1080p ideal para chamadas e streaming."
+    },
+    {
+      "id": "8",
+      "name": "Microfone Condensador USB",
+      "price": 399.90,
+      "category": "Áudio",
+      "image": "/public/products/img-microfone.webp",
+      "description": "Microfone USB com alta qualidade de captação."
+    },
+    {
+      "id": "9",
+      "name": "SSD NVMe 1TB",
+      "price": 549.90,
+      "category": "Armazenamento",
+      "image": "/public/products/img-ssd.webp",
+      "description": "SSD NVMe de alta velocidade para desempenho máximo."
+    },
+    {
+      "id": "10",
+      "name": "HD Externo 2TB",
+      "price": 479.90,
+      "category": "Armazenamento",
+      "image": "/public/products/img-hd.webp",
+      "description": "HD externo portátil com conexão USB 3.0."
+    },
+    { 
+      "id": "11",
+      "name": "Placa de Vídeo RTX 4060",
+      "price": 2399.90, 
+      "category": "Hardware",
+      "image": "/public/products/img-gpu.jpg",
+      "description": "Placa de vídeo com ray tracing e DLSS." 
+    },
+    {
+      "id": "12",
+      "name": "Processador Ryzen 7",
+      "price": 1899.90,
+      "category": "Hardware",
+      "image": "/public/products/img-cpu.webp",
+      "description": "Processador de alto desempenho para multitarefas."
+    },
+    {
+      "id": "13",
+      "name": "Memória RAM 16GB DDR4",
+      "price": 399.90,
+      "category": "Hardware",
+      "image": "/public/products/img-ram.jpg",
+      "description": "Memória RAM DDR4 com alta frequência." 
+    },
+    {
+      "id": "14",
+      "name": "Fonte 650W 80 Plus Gold",
+      "price": 589.90,
+      "category": "Hardware",
+      "image": "/public/products/img-fonte.webp",
+      "description": "Fonte eficiente com certificação 80 Plus Gold."
+    },
+    {
+      "id": "15",
+      "name": "Gabinete Gamer com Vidro",
+      "price": 499.90,
+      "category": "Hardware",
+      "image": "/public/products/img-gabinete.webp",
+      "description": "Gabinete com lateral em vidro temperado e RGB."
+    },
+    {
+      "id": "16",
+      "name": "Notebook Ultrafino i5",
+      "price": 4299.90,
+      "category": "Computadores",
+      "image": "/public/products/img-notebook.webp",
+      "description": "Notebook leve e potente para trabalho e estudos."
+    },
+    {
+      "id": "17",
+      "name": "Tablet 10\" Android",
+      "price": 1599.90,
+      "category": "Mobile",
+      "image": "/public/products/img-tablet.jpg",
+      "description": "Tablet com tela de 10 polegadas e ótimo desempenho."
+    },
+    {
+      "id": "18",
+      "name": "Smartphone 5G 128GB",
+      "price": 2799.90,
+      "category": "Mobile",
+      "image": "/public/products/img-smartphone.webp",
+      "description": "Smartphone com conectividade 5G e câmera avançada."
+    },
+    {
+      "id": "19",
+      "name": "Smartwatch Fitness",
+      "price": 699.90,
+      "category": "Wearables",
+      "image": "/public/products/img-smartwatch.webp",
+      "description": "Relógio inteligente com monitoramento de saúde."
+    },
+    {
+      "id": "20",
+      "name": "Controle Gamer Wireless",
+      "price": 329.90,
+      "category": "Periféricos",
+      "image": "/public/products/img-controle.png",
+      "description": "Controle sem fio com vibração dupla e alta compatibilidade."
+    }
+  ]
+}
