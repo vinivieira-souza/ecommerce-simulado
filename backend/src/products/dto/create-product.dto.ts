@@ -9,6 +9,7 @@ import {
 import { basename } from 'path';
 
 export class CreateProductDto {
+  @IsString()
   @IsNotEmpty({ message: 'O nome não pode ser vazio.' })
   @Length(3, 100, { message: 'O nome deve ter entre 3-100 caracteres.' })
   name: string;
@@ -17,6 +18,7 @@ export class CreateProductDto {
   @IsPositive({ message: 'O preço deve ser maior que zero.' })
   price: number;
 
+  @IsString()
   @IsNotEmpty({ message: 'A categoria não pode estar vazia.' })
   category: string;
 
@@ -31,6 +33,7 @@ export class CreateProductDto {
   })
   image: string;
 
+  @IsString()
   @IsNotEmpty({ message: 'A descrição não pode estar vazia.' })
   description: string;
 }

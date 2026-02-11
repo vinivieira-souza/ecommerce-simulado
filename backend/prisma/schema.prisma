@@ -15,4 +15,7 @@ model Product {
   category    String
   image       String
   description String
+
+  @@index([category])
+  @@index([name])
 }
